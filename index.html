@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paddy's Website</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 650px;
+      margin: 60px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      background: #f9fafb;
+      color: #111827;
+    }
+    h1 { color: #2563eb; }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to My Website</h1>
+  <p>This site is live and hosted for free on GitHub Pages.</p>
+  <button onclick="document.getElementById('msg').textContent = 'Button clicked! Your JavaScript works.'">
+    Click Me
+  </button>
+  <p id="msg"></p>
+</body>
+</html>
